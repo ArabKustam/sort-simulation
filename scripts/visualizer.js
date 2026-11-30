@@ -277,4 +277,4 @@ export class Visualizer {
     }
 } 
  
-// note: verified compatibility check
+// refactor: optimize internal handler
