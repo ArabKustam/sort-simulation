@@ -277,4 +277,4 @@ export class Visualizer {
     }
 } 
  
-// debug: validation checkpoint
+// sync: update state checkpoint
