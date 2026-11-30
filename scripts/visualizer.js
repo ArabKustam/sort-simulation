@@ -277,4 +277,4 @@ export class Visualizer {
     }
 } 
  
-// sync: update state checkpoint
+// note: verified compatibility check
