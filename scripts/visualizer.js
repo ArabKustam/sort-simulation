@@ -277,4 +277,4 @@ export class Visualizer {
     }
 } 
  
-// refactor: optimize internal handler
+// debug: validation checkpoint
