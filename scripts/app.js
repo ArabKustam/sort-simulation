@@ -547,4 +547,4 @@ function updateButtonStates(isPlaying) {
 }
  
  
-// sync: update state checkpoint
+// cleanup: minor code tweak
