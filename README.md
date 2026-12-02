@@ -70,4 +70,4 @@
 Автор: **markdip** | 2025
  
 
-<!-- debug: validation checkpoint -->
+<!-- cleanup: minor code tweak -->
